@@ -1,0 +1,2 @@
+mv: cannot move 'Exercicio' to 'lista-vetor-objetos/Exercicio': Permission denied
+mv: cannot stat 'Exercicios': No such file or directory
